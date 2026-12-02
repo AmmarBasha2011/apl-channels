@@ -1,0 +1,18 @@
+{
+  "name": "channels",
+  "version": "1.0.0",
+  "title": "مكتبة channels للغة APL",
+  "description": "ويب سوكت لجانغو. كلمات عربية للغة APL تلف حزمة channels.",
+  "entry": "channels_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "channels"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "channels"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-channels"
+}

@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة channels للغة APL
 
 ويب سوكت لجانغو. كلمات عربية للغة APL تلف حزمة Python الحقيقية `channels`.
